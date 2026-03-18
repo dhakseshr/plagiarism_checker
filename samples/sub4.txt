@@ -1,0 +1,9 @@
+Binary search trees (BSTs) are hierarchical data structures in which each node stores a key, with all keys in the left subtree smaller than the node's key and all keys in the right subtree larger. This ordering property enables O(log n) average-case time for search, insertion, and deletion, assuming the tree remains reasonably balanced.
+
+Self-balancing BST variants such as AVL trees and Red-Black trees maintain balance automatically after insertions and deletions. AVL trees enforce a strict balance factor, ensuring the heights of the left and right subtrees differ by at most one. Red-Black trees use a more relaxed coloring invariant that permits slightly less balance but results in fewer rotations and often better practical performance.
+
+B-trees and B+ trees generalize the BST concept to allow nodes with many children, making them exceptionally suited for disk-based storage systems and database indices. By keeping the tree height small relative to the total number of stored keys, B-trees minimize the number of disk reads required for each operation.
+
+Tries, also known as prefix trees, store strings character by character in a tree structure where each path from root to a terminal node represents a complete key. They support O(m) time for search and insertion where m is the key length, independent of the number of stored keys. Tries are widely used in autocomplete systems, spell checkers, and IP routing tables.
+
+Segment trees are powerful data structures that allow efficient range queries and point updates over an array in O(log n) time. They are particularly useful in competitive programming and real-time systems where repeated queries over dynamic data are required.

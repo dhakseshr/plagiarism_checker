@@ -1,0 +1,7 @@
+Sorting algorithms form one of the most fundamental topics in computer science and algorithm design. Among the most widely studied are quicksort, mergesort, and heapsort, each with distinct performance characteristics. Quicksort, developed by Tony Hoare in 1959, operates by selecting a pivot element and partitioning the array around it, recursively sorting each partition. Its average-case time complexity is O(n log n), though its worst-case is O(n^2) when the pivot selection is poor.
+
+Mergesort, in contrast, guarantees O(n log n) performance in all cases by dividing the input array in half, recursively sorting each half, and then merging the two sorted halves together. It is a stable sort and works exceptionally well for linked lists and external sorting scenarios where data does not fit in memory. The merge step is the critical operation and requires O(n) auxiliary space.
+
+Heapsort uses a binary heap data structure to sort elements in place with O(n log n) worst-case time and O(1) additional space. It begins by building a max-heap from the input, then repeatedly extracts the maximum element and places it at the end of the array. While heapsort does not perform as well as quicksort in practice due to poor cache behavior, it is notable for its guaranteed time complexity.
+
+Understanding the trade-offs between these algorithms is essential for software engineers. Factors such as data size, memory constraints, stability requirements, and expected input distribution all influence the choice of sorting algorithm in real-world applications.

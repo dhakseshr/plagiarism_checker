@@ -1,0 +1,11 @@
+Concurrency and parallel programming have become essential skills as modern hardware increasingly relies on multiple cores to deliver performance. Thread-based concurrency in languages like C++ requires careful management of shared state to avoid data races, deadlocks, and priority inversion.
+
+Mutexes and condition variables are the foundational synchronization primitives. A mutex ensures that only one thread at a time holds exclusive access to a critical section. Condition variables allow threads to efficiently wait for a specific condition to become true without busy-waiting, using notifications from other threads when the condition changes.
+
+Lock-free data structures use atomic operations and careful memory ordering to achieve synchronization without mutexes, eliminating the risk of deadlock at the cost of significantly increased design complexity. Algorithms such as Michael-Scott queues and Harris linked lists demonstrate that many common data structures can be implemented in a wait-free or lock-free manner.
+
+The actor model offers an alternative concurrency paradigm in which computations are encapsulated as independent actors communicating exclusively through asynchronous message passing. This model avoids shared mutable state entirely and scales naturally to distributed systems. Frameworks like Akka and Erlang's OTP embody this philosophy.
+
+Memory models define the visibility guarantees for memory operations across threads. The C++11 memory model introduced a formal specification with ordering constraints ranging from relaxed to sequentially consistent. Understanding acquire-release semantics is critical for writing correct lock-free code that performs well on modern out-of-order processors.
+
+Cache coherency protocols such as MESI ensure that each processor core observes a consistent view of memory, but false sharing between cores writing to nearby memory locations can severely degrade performance in multi-threaded programs.

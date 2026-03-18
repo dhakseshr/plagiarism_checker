@@ -1,0 +1,9 @@
+Graph traversal algorithms are fundamental tools for exploring networks and solving connectivity problems. Breadth-first search (BFS) explores nodes level by level using a queue, making it ideal for finding shortest paths in unweighted graphs. Depth-first search (DFS) uses a stack or recursion to explore as deep as possible along each branch before backtracking.
+
+Quicksort, developed by Tony Hoare in 1959, operates by selecting a pivot element and partitioning the array around it, recursively sorting each partition. Its average-case time complexity is O(n log n), though its worst-case is O(n^2) when the pivot selection is poor. This makes it a popular but situationally sensitive choice.
+
+Dynamic programming is another cornerstone of algorithm design. It solves complex problems by breaking them into overlapping subproblems and storing solutions to avoid redundant computation. Classic examples include the knapsack problem, the longest common subsequence, and matrix chain multiplication.
+
+Heapsort uses a binary heap data structure to sort elements in place with O(n log n) worst-case time and O(1) additional space. It begins by building a max-heap from the input, then repeatedly extracts the maximum element and places it at the end of the array. While heapsort does not perform as well as quicksort in practice due to poor cache behavior, it is notable for its guaranteed time complexity.
+
+Hash tables provide average O(1) time for insertion, deletion, and lookup operations by mapping keys to array indices using a hash function. Collision resolution strategies such as chaining and open addressing determine the practical performance of hash tables under high load factors.
