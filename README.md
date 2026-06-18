@@ -1,3 +1,5 @@
+Name: R Dhaksesh
+
 # Plagiarism Checker
 
 A two-phase C++ plagiarism detection system using rolling hash, dynamic programming, 2D segment trees, and multithreading to detect global, paraphrased, and patchwork plagiarism patterns.
